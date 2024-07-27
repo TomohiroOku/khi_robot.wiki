@@ -4,3 +4,9 @@
    - [x] URDF ファイルを RViz で表示する
    - [x] *description を colcon ビルドする
    - [x] URDF ファイルを Gazebo で表示する
+- [ ] ひとつのモデルをコントロールする
+   - [x] ROS2 Control で制御する
+   - [ ] Gazebo プラグインで制御する
+   - [x] GZ ROS2 Control で制御する
+   - [x] カスタムハードウェアを実装する
+   - [ ] カスタムコントローラーを実装する
