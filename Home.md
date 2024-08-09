@@ -15,6 +15,16 @@
 
 - Ubuntu 24.04 は MESA ドライバを更新する必要がある
 
+```sh
+$ sudo apt install mesa-utils software-properties-common -y
+$ glxinfo | grep "OpenGL version"
+OpenGL version string: 4.5 (Compatibility Profile) Mesa 24.0.9-0ubuntu0.1
+$ sudo add-apt-repository ppa:kisak/kisak-mesa -y
+$ sudo apt update && sudo apt upgrade -y
+$ glxinfo | grep "OpenGL version"
+OpenGL version string: 4.5 (Compatibility Profile) Mesa 24.1.5 - kisak-mesa PPA
+```
+
 # Templates
 
 ## CMakeLists.txt for Custom Hardware
