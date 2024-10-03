@@ -25,7 +25,7 @@ $ glxinfo | grep "OpenGL version"
 OpenGL version string: 4.5 (Compatibility Profile) Mesa 24.1.5 - kisak-mesa PPA
 ```
 
-- `colcon-argcomplete.sh` がない
+- `colcon-argcomplete.sh` がない -> `colcon_cd.sh` を使う
 
 # Templates
 
