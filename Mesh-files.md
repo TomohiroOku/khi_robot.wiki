@@ -39,3 +39,4 @@ URDF Preview と RViz とでモデルが鏡映反転する。モデル座標系�
 ![image](https://github.com/user-attachments/assets/a079dad9-22d8-48f1-9f48-8f824c40dac2)
 
 RS007L_J0.stl（土台）を見ると、座標系がアプリ間で一致しているにもかかわらず側面ピンの取り付け位置が yz 面で反転している。
+公式の動画を確認すると RViz の表示が正しいとわかる。
