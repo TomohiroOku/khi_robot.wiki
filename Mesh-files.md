@@ -28,3 +28,14 @@ MeshLab で編集したファイルを stl/dae ファイルで出力すると Rv
 ## stl と dae
 
 stl は collision 用、dae は visual 用。stl は色情報を保持しない。
+
+## 鏡映面
+
+URDF Preview と RViz とでモデルが鏡映反転する。モデル座標系の yz面に対して反転しており、+x方向が逆ということ。
+これは右手系、左手系の違いであり、メッシュデータがCADでつくられたことが原因。CADは左手系。
+
+![image](https://github.com/user-attachments/assets/f58f8bdc-6324-4535-82ea-1af8db5b8168)
+
+![image](https://github.com/user-attachments/assets/a079dad9-22d8-48f1-9f48-8f824c40dac2)
+
+RS007L_J0.stl（土台）を見ると、座標系がアプリ間で一致しているにもかかわらず側面ピンの取り付け位置が yz 面で反転している。
